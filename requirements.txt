@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+numpy
+pydantic
+jinja2
+python-multipart
+python-dotenv
+beautifulsoup4
